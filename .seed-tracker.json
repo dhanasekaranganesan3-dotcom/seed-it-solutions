@@ -91,8 +91,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-16T17:09:10.837Z"
+    },
+    "Q0.7": {
+      "questionId": "Q0.7",
+      "title": "Print Float with 3 Decimals",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.7-print-float-with-3-decimals",
+      "lastSolvedAt": "2026-12-16T17:09:36.731Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:09:28.245Z"
+  "lastSynced": "2026-12-16T17:09:36.731Z"
 }
