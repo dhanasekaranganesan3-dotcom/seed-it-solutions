@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-16T17:09:44.302Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-16T17:09:53.056Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:09:44.302Z"
+  "lastSynced": "2026-12-16T17:09:53.056Z"
 }
