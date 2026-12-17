@@ -16,6 +16,6 @@ public class Main {
         // Write your solution here
       float n1 = sc.nextFloat();
       int n2 = sc.nextInt();
-      System.out.printf("%."+n2+"f", n1);
+      System.out.printf("%."+n2+"f",n1);
     }
 }
