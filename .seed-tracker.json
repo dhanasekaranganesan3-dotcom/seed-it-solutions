@@ -194,7 +194,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
-      "lastSolvedAt": "2026-12-17T13:06:01.527Z"
+      "lastSolvedAt": "2026-12-17T14:35:02.301Z"
     },
     "Q0.16": {
       "questionId": "Q0.16",
@@ -276,5 +276,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:34:30.005Z"
+  "lastSynced": "2026-12-17T14:35:02.301Z"
 }
