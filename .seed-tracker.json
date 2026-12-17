@@ -182,8 +182,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
       "lastSolvedAt": "2026-12-17T12:58:19.924Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-17T13:06:01.527Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T12:58:19.924Z"
+  "lastSynced": "2026-12-17T13:06:01.527Z"
 }
