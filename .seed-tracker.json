@@ -109,14 +109,14 @@
       "questionId": "Q0.9",
       "title": "Print Integer with Explicit Sign",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
+      "category": "Math",
+      "difficulty": "Beginner",
       "language": "java",
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-16T17:09:44.302Z"
+      "folderPath": "Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-17T14:34:01.624Z"
     },
     "Q0.11": {
       "questionId": "Q0.11",
@@ -263,5 +263,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:33:55.587Z"
+  "lastSynced": "2026-12-17T14:34:01.624Z"
 }
