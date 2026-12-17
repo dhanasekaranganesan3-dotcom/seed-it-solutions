@@ -8,4 +8,4 @@
 
 ## Problem
 
-Write a program to accept a number as input (Octal or Hexadecimal) from the user and print it decimal equivalent.
+Solved on SEED-IT Platform.
