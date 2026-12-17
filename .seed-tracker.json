@@ -169,8 +169,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
       "lastSolvedAt": "2026-12-17T11:47:22.686Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "lastSolvedAt": "2026-12-17T11:48:41.208Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T11:47:22.686Z"
+  "lastSynced": "2026-12-17T11:48:41.208Z"
 }
