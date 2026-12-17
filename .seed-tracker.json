@@ -195,8 +195,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-17T13:06:01.527Z"
+    },
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting",
+      "lastSolvedAt": "2026-12-17T13:23:48.409Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T13:06:01.527Z"
+  "lastSynced": "2026-12-17T13:23:48.409Z"
 }
