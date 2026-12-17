@@ -156,8 +156,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
       "lastSolvedAt": "2026-12-16T17:10:07.620Z"
+    },
+    "Q0.6": {
+      "questionId": "Q0.6",
+      "title": "Read and Print Character",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
+      "lastSolvedAt": "2026-12-17T11:44:43.445Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T17:10:07.620Z"
+  "lastSynced": "2026-12-17T11:44:43.445Z"
 }
