@@ -221,8 +221,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal",
       "lastSolvedAt": "2026-12-17T13:36:16.150Z"
+    },
+    "Q0.18": {
+      "questionId": "Q0.18",
+      "title": "Format Float with Variable Precision",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.18-format-float-with-variable-precision",
+      "lastSolvedAt": "2026-12-17T13:55:53.062Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T13:36:16.150Z"
+  "lastSynced": "2026-12-17T13:55:53.062Z"
 }
