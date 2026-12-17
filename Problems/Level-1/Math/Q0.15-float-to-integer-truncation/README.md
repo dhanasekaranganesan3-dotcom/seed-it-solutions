@@ -8,4 +8,4 @@
 
 ## Problem
 
-Write a program to accept a float value as input from the user and print its closest integer value.
+Solved on SEED-IT Platform.
