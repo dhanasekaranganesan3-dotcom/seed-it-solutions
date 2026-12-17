@@ -8,4 +8,4 @@
 
 ## Problem
 
-Write a program to accept a float value and an integer as input. The integer represents the precision. Print the float value according to the precision.
+Solved on SEED-IT Platform.
