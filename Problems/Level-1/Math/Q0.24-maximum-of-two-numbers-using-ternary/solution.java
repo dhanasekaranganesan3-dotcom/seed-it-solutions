@@ -16,6 +16,7 @@ public class Main {
         // Write your solution here
       int n1 = sc.nextInt();
       int n2 = sc.nextInt();
-      System.out.print((n1>n2)?n1:n2);
+      int x = (n1>n2)?n1:n2;
+      System.out.println(x);
     }
 }
