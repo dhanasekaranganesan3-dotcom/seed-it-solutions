@@ -351,8 +351,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.27-scan-letters-only",
       "lastSolvedAt": "2026-12-18T01:01:46.964Z"
+    },
+    "Q0.28": {
+      "questionId": "Q0.28",
+      "title": "Maximum of Three Numbers using Ternary",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary",
+      "lastSolvedAt": "2026-12-18T01:18:33.406Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T01:01:46.964Z"
+  "lastSynced": "2026-12-18T01:18:33.406Z"
 }
