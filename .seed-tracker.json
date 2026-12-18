@@ -403,8 +403,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator",
       "lastSolvedAt": "2026-12-18T14:05:33.850Z"
+    },
+    "Q0.29": {
+      "questionId": "Q0.29",
+      "title": "Sort Three Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.29-sort-three-integers",
+      "lastSolvedAt": "2026-12-18T14:06:13.367Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:05:33.850Z"
+  "lastSynced": "2026-12-18T14:06:13.368Z"
 }
