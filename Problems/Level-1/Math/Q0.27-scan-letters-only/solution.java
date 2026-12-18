@@ -15,6 +15,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         // Write your solution here
       String s = sc.nextLine();
-      System.out.printf(s.replaceAll( "[^a-zA-Z]",""));
+      System.out.println(s.replaceAll("[^A-Za-z]", ""));
+      
     }
 }
