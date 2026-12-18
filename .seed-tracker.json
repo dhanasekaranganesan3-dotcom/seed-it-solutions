@@ -311,7 +311,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary",
-      "lastSolvedAt": "2026-12-18T00:33:56.092Z"
+      "lastSolvedAt": "2026-12-18T14:31:22.857Z"
     },
     "Q0.25": {
       "questionId": "Q0.25",
@@ -471,5 +471,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:29:23.863Z"
+  "lastSynced": "2026-12-18T14:31:22.858Z"
 }
