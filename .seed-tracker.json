@@ -148,14 +148,14 @@
       "questionId": "Q0.12",
       "title": "Product of Two Integers",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
+      "category": "Math",
+      "difficulty": "Beginner",
       "language": "java",
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
-      "lastSolvedAt": "2026-12-16T17:10:07.620Z"
+      "folderPath": "Problems/Level-1/Math/Q0.12-product-of-two-integers",
+      "lastSolvedAt": "2026-12-18T14:31:31.293Z"
     },
     "Q0.6": {
       "questionId": "Q0.6",
@@ -471,5 +471,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:31:22.858Z"
+  "lastSynced": "2026-12-18T14:31:31.293Z"
 }
