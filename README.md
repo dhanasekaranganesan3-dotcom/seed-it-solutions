@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-37%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-24-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-13-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-38%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-25-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-13-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 37 solutions
+- **JAVA**: 38 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.31 - Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) |
 | 2026-12-19 | [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.30-sort-four-integers) |
 | 2026-12-18 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) |
 | 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
-| 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (37 Problems)</b></summary>
+<summary><b>Level 1 (38 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -75,6 +75,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.28 — Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) `Easy` · java
 - [Q0.29 — Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) `Easy` · java
 - [Q0.30 — Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) `Beginner` · java
+- [Q0.31 — Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) `Beginner` · java
 - [Q0.32 — Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) `Easy` · java
 - [Q0.33 — Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) `Beginner` · java
 - [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · java
