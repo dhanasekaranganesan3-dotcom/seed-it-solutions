@@ -481,8 +481,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.30-sort-four-integers",
       "lastSolvedAt": "2026-12-19T01:31:46.970Z"
+    },
+    "Q0.31": {
+      "questionId": "Q0.31",
+      "title": "Decimal to Octal and Hexadecimal",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal",
+      "lastSolvedAt": "2026-12-19T01:36:43.510Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T01:31:46.970Z"
+  "lastSynced": "2026-12-19T01:36:43.510Z"
 }
