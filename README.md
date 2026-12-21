@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-39%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-26-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-13-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-40%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-27-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-13-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 39 solutions
+- **JAVA**: 40 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-21 | [Q0.39 - Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) |
 | 2026-12-19 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 | 2026-12-19 | [Q0.31 - Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) |
 | 2026-12-19 | [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.30-sort-four-integers) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) |
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) |
 | 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) |
-| 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (39 Problems)</b></summary>
+<summary><b>Level 1 (40 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -80,6 +80,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.33 — Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) `Beginner` · java
 - [Q0.34 — Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) `Beginner` · java
 - [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · java
+- [Q0.39 — Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) `Beginner` · java
 - [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) `Easy` · java
 - [Q0.44 — Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) `Easy` · java
 - [Q0.45 — Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) `Easy` · java
