@@ -507,8 +507,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero",
       "lastSolvedAt": "2026-12-19T01:42:25.560Z"
+    },
+    "Q0.39": {
+      "questionId": "Q0.39",
+      "title": "Day of Week from Number",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.39-day-of-week-from-number",
+      "lastSolvedAt": "2026-12-21T13:44:10.646Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T01:42:25.560Z"
+  "lastSynced": "2026-12-21T13:44:10.646Z"
 }
