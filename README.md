@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-55%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-28-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-56%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-29-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 55 solutions
+- **JAVA**: 56 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-31 | [Q0.38 - Validate Time Format HH:MM:SS](./Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss) |
 | 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
 | 2026-12-31 | [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.42-student-grade-calculator) |
 | 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-18 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
-| 2026-12-18 | [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.27-scan-letters-only) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (55 Problems)</b></summary>
+<summary><b>Level 1 (56 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -80,6 +80,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.33 — Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) `Beginner` · java
 - [Q0.34 — Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) `Beginner` · java
 - [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · java
+- [Q0.38 — Validate Time Format HH:MM:SS](./Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss) `Beginner` · java
 - [Q0.39 — Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) `Beginner` · java
 - [Q0.42 — Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) `Beginner` · java
 - [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) `Easy` · java
