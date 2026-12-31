@@ -689,8 +689,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
       "lastSolvedAt": "2026-12-29T14:30:54.724Z"
+    },
+    "Q0.42": {
+      "questionId": "Q0.42",
+      "title": "Student Grade Calculator",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.42-student-grade-calculator",
+      "lastSolvedAt": "2026-12-31T01:03:58.208Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T14:30:54.725Z"
+  "lastSynced": "2026-12-31T01:03:58.208Z"
 }
