@@ -832,8 +832,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.55-factorial-of-a-number",
       "lastSolvedAt": "2027-01-01T03:13:23.605Z"
+    },
+    "Q0.57": {
+      "questionId": "Q0.57",
+      "title": "Print Odd Numbers from 1 to N",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n",
+      "lastSolvedAt": "2027-01-01T03:16:38.563Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T03:13:23.606Z"
+  "lastSynced": "2027-01-01T03:16:38.563Z"
 }
