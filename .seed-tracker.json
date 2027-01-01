@@ -806,8 +806,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.53-print-numbers-in-given-range",
       "lastSolvedAt": "2027-01-01T03:05:48.669Z"
+    },
+    "Q0.54": {
+      "questionId": "Q0.54",
+      "title": "Sum of Numbers from 1 to N",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n",
+      "lastSolvedAt": "2027-01-01T03:08:40.143Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T03:05:48.669Z"
+  "lastSynced": "2027-01-01T03:08:40.143Z"
 }
