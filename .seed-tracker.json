@@ -767,8 +767,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto",
       "lastSolvedAt": "2027-01-01T02:57:24.264Z"
+    },
+    "Q0.51": {
+      "questionId": "Q0.51",
+      "title": "Check Odd or Even Without Arithmetic Operators",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators",
+      "lastSolvedAt": "2027-01-01T03:00:28.937Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T02:57:24.264Z"
+  "lastSynced": "2027-01-01T03:00:28.937Z"
 }
