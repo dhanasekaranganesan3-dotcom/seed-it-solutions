@@ -741,8 +741,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.46-classify-character-type",
       "lastSolvedAt": "2027-01-01T02:49:55.554Z"
+    },
+    "Q0.47": {
+      "questionId": "Q0.47",
+      "title": "Check Uppercase or Lowercase Letter",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter",
+      "lastSolvedAt": "2027-01-01T02:53:45.833Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T02:49:55.554Z"
+  "lastSynced": "2027-01-01T02:53:45.833Z"
 }
