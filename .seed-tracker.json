@@ -754,8 +754,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter",
       "lastSolvedAt": "2027-01-01T02:53:49.675Z"
+    },
+    "Q0.50": {
+      "questionId": "Q0.50",
+      "title": "Print 1 to N Using Goto",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto",
+      "lastSolvedAt": "2027-01-01T02:56:12.802Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T02:53:49.675Z"
+  "lastSynced": "2027-01-01T02:56:12.802Z"
 }
