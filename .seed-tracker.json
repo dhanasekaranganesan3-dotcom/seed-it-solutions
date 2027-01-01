@@ -793,8 +793,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n",
       "lastSolvedAt": "2027-01-01T03:03:39.164Z"
+    },
+    "Q0.53": {
+      "questionId": "Q0.53",
+      "title": "Print Numbers in Given Range",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.53-print-numbers-in-given-range",
+      "lastSolvedAt": "2027-01-01T03:05:48.669Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T03:03:39.164Z"
+  "lastSynced": "2027-01-01T03:05:48.669Z"
 }
