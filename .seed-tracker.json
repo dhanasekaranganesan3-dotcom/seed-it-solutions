@@ -728,8 +728,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss",
       "lastSolvedAt": "2026-12-31T13:46:13.529Z"
+    },
+    "Q0.46": {
+      "questionId": "Q0.46",
+      "title": "Classify Character Type",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.46-classify-character-type",
+      "lastSolvedAt": "2027-01-01T02:49:51.109Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-31T13:46:13.529Z"
+  "lastSynced": "2027-01-01T02:49:51.109Z"
 }
