@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-56%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-29-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-57%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-30-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 56 solutions
+- **JAVA**: 57 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.46-classify-character-type) |
 | 2026-12-31 | [Q0.38 - Validate Time Format HH:MM:SS](./Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss) |
 | 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
 | 2026-12-31 | [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.42-student-grade-calculator) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-18 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
-| 2026-12-18 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (56 Problems)</b></summary>
+<summary><b>Level 1 (57 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -86,6 +86,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) `Easy` · java
 - [Q0.44 — Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) `Easy` · java
 - [Q0.45 — Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) `Easy` · java
+- [Q0.46 — Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) `Beginner` · java
 - [Q0.48 — Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) `Easy` · java
 - [Q0.76 — Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) `Easy` · java
 - [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · java
