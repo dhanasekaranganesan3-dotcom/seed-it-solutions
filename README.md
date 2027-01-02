@@ -14,6 +14,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2027-01-01 | [Q0.57 - Print Odd Numbers from 1 to N](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) |
 | 2027-01-01 | [Q0.55 - Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) |
 | 2027-01-01 | [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) |
@@ -31,7 +32,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-25 | [Q0.183 - Swap Halves of Phone Number](./Problems/Level-1/General/Q0.183-swap-halves-of-phone-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.183-swap-halves-of-phone-number) |
 | 2026-12-25 | [Q0.180 - Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.180-reverse-an-integer) |
-| 2026-12-25 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2026-12-25 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.181-check-palindrome-number) |
 | 2026-12-25 | [Q0.177 - Print First and Last Digits of a Number](./Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number) |
 | 2026-12-24 | [Q0.269 - Most Frequent Character in String](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) |
