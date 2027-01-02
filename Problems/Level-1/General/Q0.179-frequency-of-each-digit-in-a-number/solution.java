@@ -4,7 +4,7 @@
  * Difficulty: Easy
  * Level: Level 1
  * Platform: SEED-IT Platform (https://seedit.site)
- * Date Solved: 2026-12-25
+ * Date Solved: 2027-01-02
  * Language: java
  */
 
@@ -14,14 +14,15 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         // Write your solution here
-      String n = sc.next();
-      int[] a = new int[10];
-      for (int i = 0;i<n.length();i++){
-        int d =n.charAt(i)-'0';
-        a[d]++;
-      }
-      for(int i = 0;i<10;i++){
-        System.out.println(i+" : "+a[i]);
+      String s =sc.next();
+      for(int i =0;i<=9;i++){
+        int count=0;
+        for (int j=0;j<s.length();j++){
+          if(s.charAt(j)==(char)(i+'0')){
+            count++;
+          }
+        }
+      System.out.println(i+" : "+count);
       }
     }
 }
